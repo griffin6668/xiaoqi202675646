@@ -1,0 +1,14 @@
+{
+  "name": "internal-message-platform",
+  "version": "1.1.0",
+  "private": true,
+  "description": "按等级分发的内部消息平台（成员手机号登录，只看到自己等级的消息）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
